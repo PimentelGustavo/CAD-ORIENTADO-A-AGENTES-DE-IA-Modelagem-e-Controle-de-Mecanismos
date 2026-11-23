@@ -4,9 +4,10 @@ Scripts e artefatos interativos que acompanham os capítulos 3 a 10 no repositó
 público do livro
 (<https://github.com/PimentelGustavo/CAD-ORIENTADO-A-AGENTES-DE-IA-Modelagem-e-Controle-de-Mecanismos>).
 Os scripts de simulação usam unidades do SI (metros, radianos, segundos) e podem
-ser executados individualmente. Os arquivos de configuração e o contrato de
-engenharia do Capítulo 8 (`AGENTS.md`, `opencode.json` e `extrair_inercia_mjcf.py`)
-ficam em `../cad-mcp/`.
+ser executados individualmente. Os arquivos de configuração, guia de instalação
+e contrato de engenharia do Capítulo 8 e dos Apêndices B e E (`AGENTS.md`,
+`opencode.json`, `INSTALACAO.md` e `extrair_inercia_mjcf.py`) ficam em
+`../cad-mcp/`.
 
 ## Requisitos
 

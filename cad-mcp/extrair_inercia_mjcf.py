@@ -3,7 +3,7 @@
 Deve ser executado dentro da sessão ativa do Autodesk Fusion (via ferramenta
 `execute_python` do servidor `autodesk-fusion-mcp` ou aba Utilitários ->
 Scripts e Complementos), onde os módulos `adsk.core` e `adsk.fusion` estão
-disponíveis (Capítulo 8, Seção 8.5.1 / Listagem 8.5).
+disponíveis (Capítulo 8, Seção 8.4.2 / Listagem 8.2).
 """
 
 import adsk.core, adsk.fusion

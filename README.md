@@ -33,8 +33,9 @@ Consulte também [`codigo/README.md`](codigo/README.md) e
 | `codigo/estudo_caso_2r.py` | Caps. 7 e 9 | Comparação PD+g, CTC, ADP e CTC+R com carga variável e Monte Carlo | Biblioteca padrão |
 | `codigo/protese_joelho.py` | Cap. 9 | Prótese ativa de joelho de 1 GDL com impedância e máquina de estados | Biblioteca padrão |
 | `codigo/Clock-1-BrianLaws.html` | Cap. 10 | Gêmeo digital 3D interativo em WebGL do *Wooden Clock 1* com exportação `.glb` | Navegador moderno |
-| `cad-mcp/AGENTS.md` | Cap. 8 e Ap. B | Contrato de engenharia para modelagem CAD via OpenCode + Fusion MCP | OpenCode + Autodesk Fusion |
-| `cad-mcp/opencode.json` | Cap. 8 | Configuração declarativa do cliente OpenCode (`127.0.0.1:8765/mcp`) | OpenCode |
+| `cad-mcp/AGENTS.md` | Cap. 8 e Ap. B | Contrato de engenharia portável para modelagem CAD via MCP | OpenCode + Autodesk Fusion |
+| `cad-mcp/opencode.json` | Cap. 8 e Ap. E | Configuração declarativa do cliente OpenCode (`127.0.0.1:8765/mcp`) | OpenCode |
+| `cad-mcp/INSTALACAO.md` | Ap. E | Guia prático de instalação e configuração no Windows 11/macOS (ref. nov/2026) | OpenCode + Autodesk Fusion |
 | `cad-mcp/extrair_inercia_mjcf.py` | Cap. 8 | Extração de massa, centro de massa e inércia da API do Fusion para MJCF | `adsk.core` / `adsk.fusion` |
 
 ## Requisitos e execução
