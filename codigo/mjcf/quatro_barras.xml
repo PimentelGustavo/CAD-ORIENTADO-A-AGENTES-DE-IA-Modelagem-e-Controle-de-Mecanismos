@@ -1,0 +1,45 @@
+<mujoco model="quatro_barras">
+  <!-- Quadrilátero articulado planar do Capítulo 3, montado com a junta de
+       corte do Capítulo 4. A configuração inicial (qpos = 0) corresponde a
+       theta1 = 40 deg, theta2 = 30.576 deg e theta3 = 74.563 deg, de modo que
+       os dois sítios coincidem e a restrição nasce satisfeita. -->
+
+  <option timestep="0.0005" integrator="RK4" gravity="0 -9.81 0"/>
+
+  <worldbody>
+    <!-- ramo 1: chassi -> manivela -> biela -->
+    <body name="crank" pos="0 0 0" euler="0 0 40">
+      <joint name="q1" type="hinge" axis="0 0 1" damping="0.01"/>
+      <geom type="capsule" fromto="0 0 0  0.08 0 0" size="0.008"
+            density="7850" rgba="0.55 0.55 0.6 1"/>
+      <body name="coupler" pos="0.08 0 0" euler="0 0 -9.424">
+        <joint name="q21" type="hinge" axis="0 0 1" damping="0.01"/>
+        <geom type="capsule" fromto="0 0 0  0.24 0 0" size="0.008"
+              density="7850" rgba="0.7 0.7 0.75 1"/>
+        <site name="coupler_tip" pos="0.24 0 0" size="0.006"/>
+      </body>
+    </body>
+
+    <!-- ramo 2: chassi -> balancim -->
+    <body name="rocker" pos="0.22 0 0" euler="0 0 74.563">
+      <joint name="q3" type="hinge" axis="0 0 1" damping="0.01"/>
+      <geom type="capsule" fromto="0 0 0  0.18 0 0" size="0.008"
+            density="7850" rgba="0.6 0.6 0.65 1"/>
+      <site name="rocker_tip" pos="0.18 0 0" size="0.006"/>
+    </body>
+  </worldbody>
+
+  <equality>
+    <!-- junta de corte: reconecta as extremidades dos dois ramos -->
+    <connect site1="coupler_tip" site2="rocker_tip"
+             solref="0.002 1" solimp="0.95 0.99 0.001"/>
+  </equality>
+
+  <actuator>
+    <motor name="motor_manivela" joint="q1" ctrlrange="-15 15"/>
+  </actuator>
+
+  <visual>
+    <global offwidth="1280" offheight="720"/>
+  </visual>
+</mujoco>
