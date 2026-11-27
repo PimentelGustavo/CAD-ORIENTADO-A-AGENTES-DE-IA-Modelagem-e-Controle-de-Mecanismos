@@ -3,13 +3,13 @@
 Repositório público oficial dos códigos de simulação, modelos, visualizadores
 interativos e arquivos de configuração que acompanham a 1.ª edição do livro
 *CAD Orientado a Agentes de IA: Modelagem e Controle de Mecanismos*, de
-Gustavo Cardoso Pimentel, Fabiano Barros de Oliveira e Guilherme Esteves Sousa
-(2026).
+Gustavo Cardoso Pimentel, Fabiano Barros de Oliveira, Guilherme Esteves Sousa,
+Christian Mariani Lucas dos Santos e Káhio Henrique Domingos Rocha (2026).
 
 ## Estrutura
 
 ```text
-codigo/     scripts Python, dados reproduzíveis, MJCF e gêmeo digital WebGL (caps. 3 a 10)
+codigo/     scripts Python, dados reproduzíveis, MJCF e visualizador 3D interativo em WebGL (caps. 3 a 10)
 cad-mcp/    contrato AGENTS.md, opencode.json e extrator inercial Fusion -> MJCF (cap. 8 e ap. B)
 ```
 
@@ -32,7 +32,7 @@ Consulte também [`codigo/README.md`](codigo/README.md) e
 | `codigo/identificacao_2r.py` | Cap. 6 | Identificação com trajetória rica/pobre e análise de extrapolação | Biblioteca padrão |
 | `codigo/estudo_caso_2r.py` | Caps. 7 e 9 | Comparação PD+g, CTC, ADP e CTC+R com carga variável e Monte Carlo | Biblioteca padrão |
 | `codigo/protese_joelho.py` | Cap. 9 | Prótese ativa de joelho de 1 GDL com impedância e máquina de estados | Biblioteca padrão |
-| `codigo/Clock-1-BrianLaws.html` | Cap. 10 | Gêmeo digital 3D interativo em WebGL do *Wooden Clock 1* com exportação `.glb` | Navegador moderno |
+| `codigo/Clock-1-BrianLaws.html` | Cap. 10 | Visualizador 3D interativo em WebGL do *Wooden Clock 1* com exportação `.glb` | Navegador moderno |
 | `cad-mcp/AGENTS.md` | Cap. 8 e Ap. B | Contrato de engenharia portável para modelagem CAD via MCP | OpenCode + Autodesk Fusion |
 | `cad-mcp/opencode.json` | Cap. 8 e Ap. E | Configuração declarativa do cliente OpenCode (`127.0.0.1:8765/mcp`) | OpenCode |
 | `cad-mcp/INSTALACAO.md` | Ap. E | Guia prático de instalação e configuração no Windows 11/macOS (ref. nov/2026) | OpenCode + Autodesk Fusion |
@@ -64,7 +64,7 @@ python estudo_caso_2r.py
 python protese_joelho.py
 ```
 
-Para inspecionar o gêmeo digital do Capítulo 10, abra
+Para inspecionar o visualizador 3D interativo do Capítulo 10, abra
 `codigo/Clock-1-BrianLaws.html` diretamente em qualquer navegador moderno com
 suporte a WebGL.
 
@@ -76,7 +76,8 @@ suporte a WebGL.
 ## Créditos e licença
 
 - **Scripts originais e artefatos do livro:** Gustavo Cardoso Pimentel,
-  Fabiano Barros de Oliveira e Guilherme Esteves Sousa — licenciados sob
+  Fabiano Barros de Oliveira, Guilherme Esteves Sousa, Christian Mariani Lucas
+  dos Santos e Káhio Henrique Domingos Rocha — licenciados sob
   [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).
 - **Referências externas utilizadas nos exemplos:**
   - *Wooden Clock 1*, de Brian Law (<https://woodenclocks.co.uk/clock-1/>) — geometria de referência do visualizador `codigo/Clock-1-BrianLaws.html`;

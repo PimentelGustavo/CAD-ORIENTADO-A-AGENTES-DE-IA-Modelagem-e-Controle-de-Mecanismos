@@ -38,7 +38,7 @@ pip install mujoco          # opcional em sintonia_mcp.py (--mujoco)
 | `identificacao_2r.py` | 6 | identificação do 2R com trajetória rica e pobre; extrapolação | biblioteca padrão |
 | `estudo_caso_2r.py` | 7 e 9 | comparação PD+g, CTC, ADP e CTC+R com carga variável | biblioteca padrão |
 | `protese_joelho.py` | 9 | prótese de joelho de 1 GDL com impedância e máquina de estados | biblioteca padrão |
-| `Clock-1-BrianLaws.html` | 10 | gêmeo digital 3D em WebGL do *Wooden Clock 1* com exportação `.glb` | navegador moderno |
+| `Clock-1-BrianLaws.html` | 10 | visualizador 3D interativo em WebGL do *Wooden Clock 1* com exportação `.glb` | navegador moderno |
 
 ## Execução
 
